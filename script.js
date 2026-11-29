@@ -54,7 +54,9 @@ const roles = [
 ];
 
 
-
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
 
 
 function typeEffect() {
