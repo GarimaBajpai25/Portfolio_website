@@ -106,9 +106,9 @@ function typeEffect() {
 typeEffect();
 
 
-// ================================
+// ==============================================
 // SCROLL REVEAL
-// ================================
+// ================================================
 
 const revealElements = document.querySelectorAll(".reveal");
 
