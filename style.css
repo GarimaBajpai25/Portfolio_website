@@ -70,12 +70,9 @@ textarea {
     border-bottom: 1px solid var(--border);
 }
 
-.navbar {
-    height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
+
+
+
 
 .logo {
     font-size: 25px;
