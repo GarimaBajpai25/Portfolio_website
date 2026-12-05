@@ -85,6 +85,16 @@ textarea {
 
 
 
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+
 
 
 .nav-links {
