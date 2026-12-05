@@ -105,12 +105,8 @@ textarea {
 
 
 
-.nav-links a {
-    color: var(--muted);
-    font-size: 14px;
-    font-weight: 500;
-    transition: 0.3s;
-}
+
+
 
 .nav-links a:hover,
 .nav-links a.active {
