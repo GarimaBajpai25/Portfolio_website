@@ -206,11 +206,14 @@ textarea {
     color: var(--secondary);
 }
 
+
+
 .hero-description {
     color: var(--muted);
     max-width: 600px;
     margin-bottom: 30px;
 }
+
 
 .hero-buttons {
     display: flex;
