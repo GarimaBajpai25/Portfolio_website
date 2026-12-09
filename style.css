@@ -255,15 +255,20 @@ textarea {
     box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
 }
 
+
+
 .secondary-btn {
     border: 1px solid var(--border);
     color: var(--text);
 }
 
+
 .secondary-btn:hover {
     border-color: var(--primary);
     color: var(--primary);
 }
+
+
 
 .social-links {
     display: flex;
