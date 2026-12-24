@@ -354,7 +354,10 @@ textarea {
 }
 
 
-
+.code-icon {
+    top: 35px;
+    left: 25px;
+}
 
 
 .data-icon {
