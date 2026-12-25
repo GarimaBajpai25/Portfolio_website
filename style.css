@@ -363,7 +363,11 @@ textarea {
 
 
 
-
+.data-icon {
+    bottom: 35px;
+    right: 25px;
+    color: var(--secondary);
+}
 
 /* =========================
    SECTION HEADING
