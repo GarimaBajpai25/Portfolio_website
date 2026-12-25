@@ -382,13 +382,9 @@ textarea {
 
 
 
-.section-tag {
-    color: var(--primary);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
-}
+
+
+
 
 .section-heading h2 {
     font-size: clamp(30px, 5vw, 43px);
