@@ -429,6 +429,14 @@ textarea {
 
 
 
+.about-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
 
 
 .about-card:hover {
