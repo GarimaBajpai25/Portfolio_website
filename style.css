@@ -482,7 +482,14 @@ textarea {
     gap: 20px;
 }
 
-
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px 20px;
+    border-radius: 13px;
+    text-align: center;
+    transition: 0.3s;
+}
 
 
 
