@@ -493,10 +493,8 @@ textarea {
 
 
 
-.skill-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--primary);
-}
+
+
 
 .skill-card i {
     font-size: 35px;
