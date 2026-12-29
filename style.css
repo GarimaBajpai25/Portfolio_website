@@ -493,6 +493,11 @@ textarea {
 
 
 
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
 
 
 
