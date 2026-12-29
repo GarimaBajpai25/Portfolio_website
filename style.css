@@ -522,9 +522,8 @@ textarea {
    PROJECTS
 ========================= */
 
-.projects {
-    background: var(--bg-light);
-}
+
+
 
 .projects-grid {
     display: grid;
