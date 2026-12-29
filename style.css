@@ -531,11 +531,8 @@ textarea {
 
 
 
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
+
+
 
 .project-card {
     background: var(--card);
