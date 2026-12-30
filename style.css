@@ -631,6 +631,9 @@ textarea {
    EDUCATION
 ========================= */
 
+.education {
+    background: var(--bg);
+}
 
 .timeline {
     max-width: 850px;
