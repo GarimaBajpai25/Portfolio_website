@@ -539,6 +539,14 @@ textarea {
 
 
 
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
 
 
 .project-card:hover {
