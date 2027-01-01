@@ -637,6 +637,11 @@ textarea {
 
 
 
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
 
 
 .timeline::before {
