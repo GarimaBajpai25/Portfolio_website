@@ -707,9 +707,7 @@ textarea {
    CERTIFICATIONS
 ========================= */
 
-.certifications {
-    background: var(--bg-light);
-}
+
 
 .cert-grid {
     display: grid;
